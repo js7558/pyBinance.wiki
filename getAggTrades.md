@@ -18,7 +18,9 @@ The documentation specifies a type of LONG for fromId, startTime, and endTime.  
 bn = Binance()
 
 queryParams['symbol'] = 'ETHBTC'
+
 queryParams['limit'] = 5
+
 queryParams['fromId'] = 123456
 
 orderBook = bn.getAggTrades(queryParams)
