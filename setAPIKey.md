@@ -1,16 +1,18 @@
-## DESCRIPTION
+### DESCRIPTION
 sets apikey
                 
-## INPUTS
+### INPUTS
 apikey: the apikey 
                
-## OUTPUTS
+### OUTPUTS
 None. Returns 1
 
-## NOTES
+### NOTES
 n/a
 
-## EXAMPLE
+### EXAMPLE
 bn = Binance()
-secret='abc123456def'
-bn.setSecretKey(secret)
+
+apikey='abc123456def'
+
+bn.setAPIKey(apikey)
