@@ -1,4 +1,4 @@
-pyBinance wiki
+# pyBinance wiki
 
 ## API Usage
 * [setAPIKey](setAPIKey)
