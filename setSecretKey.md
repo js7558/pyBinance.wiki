@@ -2,7 +2,7 @@
 sets secret key
                 
 ### INPUTS
-* **secret**: the secret key you obtained from Binance
+**secret**: the secret key you obtained from Binance
                
 ### OUTPUTS
 None. Returns 1
