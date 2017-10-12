@@ -4,7 +4,7 @@ Gets the order book for a given asset with GET /api/v1/depth
 ### INPUTS
 python dictionary of input parameters as specified in the Binance API documentation
          
-           ex.  {'symbol':'SALTBTC','limit':5} 
+            {'symbol':'SALTBTC','limit':5} 
                
 ### OUTPUTS
 returns a json object as specified in the API documentation or 0 if there was a problem
