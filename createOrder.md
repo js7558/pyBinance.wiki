@@ -12,11 +12,12 @@ returns a json object as specified in the API documentation or 0 if there was a 
 Be careful, real money at play here!  Test out with the testFlag=True or with small numbers before you start firing off orders.
 
 The rules around what parameters are mandatory on the Binance documentation are a bit squishy.  For example, the docs say that price and timeInForce are mandatory.  This seems to only be true for orders of type=LIMIT, as specifying these with type=MARKET resulted in error messages from Binance.  The createOrder method accounts for this case but there may be others.
+
+This method requires signing, so make sure to specify apikey and secret as below
               
 ### EXAMPLE
 bn = Binance()
 
-# this method requires signing, so both apikey and secret must be set
 bn.setSecretKey(readConfig('secret'))
 
 bn.setAPIKey(readConfig('apikey'))
