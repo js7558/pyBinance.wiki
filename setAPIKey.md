@@ -2,7 +2,7 @@
 sets apikey
                 
 ### INPUTS
-apikey: the apikey 
+**apikey**: the apikey you obtained from Binance
                
 ### OUTPUTS
 None. Returns 1
