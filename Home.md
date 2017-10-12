@@ -2,8 +2,8 @@ pyBinance wiki
 
 ## API Usage
 * [setAPIKey](setAPIKey)
-* [setSecretKey]
-* [getOrderBook]
+* [setSecretKey](setSecretKey)
+* [getOrderBook](getOrderBook)
 * [getAggTrades]
 * [getKline]
 * [getTicker]
