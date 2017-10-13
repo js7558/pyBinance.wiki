@@ -22,4 +22,4 @@ bn.setAPIKey(readConfig('apikey'))
 
 queryParams={}
 
-myorder = bn.getAllOrders(queryParams)
+myorder = bn.getAccountInfo(queryParams)
